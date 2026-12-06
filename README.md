@@ -103,4 +103,4 @@ python3 tools/check_stone_basin_render.py
 
 场景与角色素材由 ImageGen 生成，提示词、输入与实际输出均有来源记录。像素字体、配音模型和音乐的来源分别保留在制作工程中。
 
-目前尚未添加项目级 `LICENSE`；第三方组件与素材的许可见[素材与许可索引](docs/assets/README.md)。
+项目代码以 [MIT](LICENSE) 许可发布；第三方组件与素材沿用各自的许可，见[素材与许可索引](docs/assets/README.md)。
